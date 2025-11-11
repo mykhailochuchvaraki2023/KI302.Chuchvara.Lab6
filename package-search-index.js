@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"Ki302.Chuchvara.Lab6"}];updateSearchResults();
